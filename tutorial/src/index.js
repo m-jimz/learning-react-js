@@ -8,6 +8,15 @@ import { createRoot } from 'react-dom/client';
 
 // looks readable than the other greeting function
 
+// const Greetings = () => {
+//   return React.createElement(
+//     'div',
+//     {},
+//     React.createElement('hi', {}, 'hello world')
+//   )
+
+// }
+
 // JSX Rules
 // return single element
 // div / section / article or fragement
@@ -18,28 +27,37 @@ import { createRoot } from 'react-dom/client';
 
 // JSX fragment
 
+// function Greeting() {
+//   return (
+//     <div className="">
+//       <h2>Hello People</h2>
+//       <ul>
+//         <li>
+//           <a href="#">hello world</a>
+//         </li>
+//         <img src="" alt="" />
+//         <input type="text" name="" id="" />
+//       </ul>
+//     </div>
+//   );
+// }
+
+// Nested Components, React Tools
+
 function Greeting() {
   return (
     <div>
-      <div>
-        <h2>Hello People</h2>
-        <ul>
-          <a href="#">hello world</a>
-        </ul>
-      </div>
-      <div></div>
+      <Person />
+      <Message />
     </div>
   );
 }
 
-// const Greetings = () => {
-//   return React.createElement(
-//     'div',
-//     {},
-//     React.createElement('hi', {}, 'hello world')
-//   )
-
-// }
+// arrow function
+const Person = () => <h2>john doe</h2>;
+const Message = () => {
+  return <p>this is my message</p>;
+};
 
 // get the root element
 const root = createRoot(document.getElementById('root'));
