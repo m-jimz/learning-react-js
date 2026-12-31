@@ -54,23 +54,43 @@ import './index.css';
 // Nested Components, React Tools
 // CSS
 
+// setup vars
+// js object
+const firstbook = {
+  img: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF8D9D_sI-WI3U424MTc1M1E61I71WMILTioDv9YHqHg&s=10',
+  title: 'I Love You to the Moon and Back',
+  author: 'Amelia Hepworth',
+};
+
+const secondbook = {
+  img: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF8D9D_sI-WI3U424MTc1M1E61I71WMILTioDv9YHqHg&s=10',
+  title: 'Our Class is a Family',
+  author: 'Shannon Olsen',
+};
+
 function BookList() {
   return (
     <section className="bookList">
-      <Book />
+      <Book
+        img={firstbook.img}
+        title={firstbook.title}
+        author={firstbook.author}
+      />
+      <Book
+        img={secondbook.img}
+        title={secondbook.title}
+        author={secondbook.author}
+      />
     </section>
   );
 }
 
-const Book = () => {
-  const title = 'I Love You to the Moon and Back';
+const Book = (props) => {
   return (
     <article className="book">
-      <img
-        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF8D9D_sI-WI3U424MTc1M1E61I71WMILTioDv9YHqHg&s=10"
-        alt=""
-      />
-      <h1>{title}</h1>;<h4>Amealia Hepworth</h4>
+      <img src={props.img} alt="" />
+      <h1>{props.title}</h1>
+      <h4>{props.author}</h4>
     </article>
   );
 };
