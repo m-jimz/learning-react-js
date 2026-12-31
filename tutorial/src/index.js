@@ -1,5 +1,8 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
+
+// CSS
+import './index.css';
 // ES6 modules
 
 // any function for a component needs to be capatize
@@ -14,6 +17,12 @@ import { createRoot } from 'react-dom/client';
 //     {},
 //     React.createElement('hi', {}, 'hello world')
 //   )
+
+// arrow function explicit or implict
+// const Person = () => <h2>john doe</h2>;
+// const Message = () => {
+//   return <p>this is my message</p>;
+// };
 
 // }
 
@@ -43,11 +52,11 @@ import { createRoot } from 'react-dom/client';
 // }
 
 // Nested Components, React Tools
-
 // CSS
+
 function BookList() {
   return (
-    <section>
+    <section className="bookList">
       <Book />
       <Book />
       <Book />
@@ -61,7 +70,7 @@ function BookList() {
 
 const Book = () => {
   return (
-    <article>
+    <article className="book">
       <Image></Image>
       <Title />
       <Author />
@@ -83,12 +92,6 @@ const Title = () => {
 const Author = () => {
   return <h4>Amelia Hepworth</h4>;
 };
-
-// arrow function explicit or implict
-// const Person = () => <h2>john doe</h2>;
-// const Message = () => {
-//   return <p>this is my message</p>;
-// };
 
 // get the root element
 const root = createRoot(document.getElementById('root'));
