@@ -58,39 +58,21 @@ function BookList() {
   return (
     <section className="bookList">
       <Book />
-      <Book />
-      <Book />
-      <Book />
-      <Book />
-      <Book />
-      <Book />
     </section>
   );
 }
 
 const Book = () => {
+  const title = 'I Love You to the Moon and Back';
   return (
     <article className="book">
-      <Image></Image>
-      <Title />
-      <Author />
+      <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF8D9D_sI-WI3U424MTc1M1E61I71WMILTioDv9YHqHg&s=10"
+        alt=""
+      />
+      <h1>{title}</h1>;<h4>Amealia Hepworth</h4>
     </article>
   );
-};
-
-const Image = () => (
-  <img
-    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF8D9D_sI-WI3U424MTc1M1E61I71WMILTioDv9YHqHg&s=10"
-    alt=""
-  />
-);
-
-const Title = () => {
-  return <h1>I Love You to the Moon and Back</h1>;
-};
-
-const Author = () => {
-  return <h4>Amelia Hepworth</h4>;
 };
 
 // get the root element
